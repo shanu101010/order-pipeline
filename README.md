@@ -4,7 +4,7 @@ A near-real-time data pipeline: fake orders go into Kafka, Spark cleans them, an
 
 ## Status
 Core pipeline complete and running in GitHub Codespaces.
-Not included yet: Airflow, AWS, Grafana, automated tests.
+
 
 ## Flow
 producer.py -> Kafka (topic `orders`) -> cleaner.py (Spark) -> Parquet files -> dashboard.py
